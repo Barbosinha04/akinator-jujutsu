@@ -2,7 +2,18 @@
 
 Jogo no estilo Akinator que tenta adivinhar o personagem de **Jujutsu Kaisen** em que você está pensando, fazendo perguntas de sim ou não.
 
-> 🚧 Em desenvolvimento. A camada de dados está pronta e o motor do jogo está sendo construído passo a passo.
+## Como jogar
+```
+python seed.py
+python jogo.py
+```
+Pense em um personagem e responda: `s` (sim), `n` (não), `ps` (provavelmente sim), `pn` (provavelmente não) ou `ns` (não sei).
+
+## O algoritmo
+1. Todo personagem começa com a mesma probabilidade.
+2. A cada rodada, o jogo escolhe a pergunta cuja chance de "sim" está mais perto de 50%, ou seja, a que divide melhor os candidatos.
+3. Cada resposta multiplica a chance de cada personagem por `1 - |resposta - valor do personagem|`. Quem combina mantém a chance e quem não combina perde. Um piso mínimo evita que um erro do jogador elimine o personagem certo.
+4. Quando um personagem passa de 85% de chance, o jogo chuta. Se errar, descarta esse personagem e continua.
 
 ## Tecnologias
 - Python
@@ -24,7 +35,7 @@ data/perguntas.csv + data/personagens.csv ──────────┘
 | `fetch_characters.py` | Baixa nomes e imagens dos personagens da API da AniList |
 | `db.py` | Conexão e schema do banco SQLite |
 | `seed.py` | Valida os CSVs e cria o banco do zero |
-| `jogo.py` | Carrega os dados do banco (base do motor do jogo) |
+| `jogo.py` | O jogo: faz as perguntas, calcula as probabilidades e chuta o personagem |
 
 ### Banco de dados
 - **personagens**: nome, id e imagem
@@ -40,6 +51,6 @@ python jogo.py
 ```
 
 ## Próximos passos
-- [ ] Fazer perguntas ao jogador e filtrar os personagens
-- [ ] Escolher a melhor pergunta a cada rodada
-- [ ] Chutar o personagem quando tiver confiança suficiente
+- [ ] Aprender personagens novos quando o jogo errar
+- [ ] Mostrar a foto do personagem no chute
+- [ ] Interface web
