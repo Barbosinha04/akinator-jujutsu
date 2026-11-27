@@ -1,0 +1,15 @@
+chave,texto
+eh_homem,O personagem é do sexo masculino?
+eh_aluno,O personagem é aluno de uma escola de jujutsu na história principal?
+eh_maldicao,O personagem é uma maldição (ou tem corpo amaldiçoado)?
+cabelo_rosa,O personagem tem cabelo rosa?
+cabelo_branco,O personagem tem cabelo branco ou prateado?
+eh_vilao,O personagem é vilão ou antagonista em algum momento?
+usa_arma,"O personagem usa arma ou ferramenta de combate (espada, martelo, lança...)?"
+familia_zenin,O personagem é da família Zenin?
+usa_fogo,O personagem usa fogo como ataque?
+usa_voz,O personagem usa a própria voz/palavras como técnica?
+usa_sangue,O personagem manipula sangue?
+usa_shikigami,O personagem invoca shikigami (criaturas) a partir de sombras?
+usa_plantas,O personagem controla plantas?
+usa_dominio,O personagem consegue usar Expansão de Domínio?

@@ -1,0 +1,21 @@
+nome,eh_homem,eh_aluno,eh_maldicao,cabelo_rosa,cabelo_branco,eh_vilao,usa_arma,familia_zenin,usa_fogo,usa_voz,usa_sangue,usa_shikigami,usa_plantas,usa_dominio
+Yuji Itadori,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+Megumi Fushiguro,1,1,0,0,0,0,0,0.5,0,0,0,1,0,0.5
+Nobara Kugisaki,0,1,0,0,0,0,1,0,0,0,0,0,0,0
+Satoru Gojo,1,0,0,0,1,0,0,0,0,0,0,0,0,1
+Ryomen Sukuna,1,0,0.5,1,0,1,0,0,1,0,0,0,0,1
+Maki Zenin,0,1,0,0,0,0,1,1,0,0,0,0,0,0
+Toge Inumaki,1,1,0,0,1,0,0,0,0,1,0,0,0,0
+Panda,1,1,0.5,0,0,0,0,0,0,0,0,0,0,0
+Suguru Geto,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+Kento Nanami,1,0,0,0,0,0,1,0,0,0,0,0,0,0
+Mahito,1,0,1,0,0,1,0,0,0,0,0,0,0,1
+Jogo,1,0,1,0,0,1,0,0,1,0,0,0,0,1
+Yuta Okkotsu,1,1,0,0,0,0,1,0,0,0,0,0,0,1
+Toji Fushiguro,1,0,0,0,0,1,1,1,0,0,0,0,0,0
+Aoi Todo,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Choso,1,0,0.5,0,0,1,0,0,0,0,1,0,0,0
+Naoya Zenin,1,0,0,0,0,1,0,1,0,0,0,0,0,0
+Kinji Hakari,1,1,0,0,0,0,0,0,0,0,0,0,0,1
+Yuki Tsukumo,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Hanami,0.5,0,1,0,0,1,0,0,0,0,0,0,1,0

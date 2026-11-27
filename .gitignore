@@ -1,0 +1,11 @@
+# Banco gerado pelo seed.py (recrie com: python seed.py)
+akinator.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Projeto de estudo separado
+akinator_2/
